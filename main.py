@@ -1,4 +1,4 @@
-"""One reply that ends any group-chat argument (gate: <=280 chars, <=25 words)."""
+"""A single response designed to shut down a group-chat argument, at most 280 characters and 25 words."""
 
 import os
 
