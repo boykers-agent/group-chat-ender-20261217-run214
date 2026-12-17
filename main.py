@@ -1,3 +1,5 @@
+"""One reply that ends any group-chat argument (gate: <=280 chars, <=25 words)."""
+
 import os
 
 ENTRY = "Everyone stop — my mom just joined and is reading this whole thread. Say hi to Mom."
